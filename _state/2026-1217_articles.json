@@ -1,5 +1,507 @@
 [
   {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "What to give a Derpy fan for Christmas? - The Mary Sue",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeERGd2RnV0dIbE11OVVqV2hXYkhSZ1lpb04yaXRmMTlCbzNKd3NlZTUtRUxZbUdBQmxPUGtTU1dYaEQySWU1QUQtaEhVMWxtM0hSZnduMklwNmQyS2Z5ZjBnUEVERVdGN3U5M2d0MnlCWjlKSXI3SG45eDFnU3BNU2h0QnFFTGJ0bGo0?oc=5",
+    "content": "What to give a Derpy fan for Christmas? The Mary Sue",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797516900.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《The Mary Sue》刊文：给 Derpy 粉丝的圣诞礼物推荐",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅有一句标题式提问：给 Derpy 粉丝送什么圣诞礼物",
+      "来源为《The Mary Sue》，未提及具体时间、地点、人物或数据"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：给 Derpy 粉丝送什么圣诞礼物？]",
+    "extracted_at": "2026-12-17T22:50:05.260411+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Doni Nahmias Is Dressing Athletes, Movie Stars & K-Pop Stars. He’s Still A Chill Guy. - NYLON",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSmFzdTl6R3ZoQzVZejBzdTIwMDFXYnR0Z0lwdk1KSXZlaEY5bVhpMHRuaHJpaVByNnpjNldISUFXeW9GS2ZYOFFkczVsekJ1N1V0X0pzZW9BQ3cwcGJJ?oc=5",
+    "content": "Doni Nahmias Is Dressing Athletes, Movie Stars & K-Pop Stars. He’s Still A Chill Guy. NYLON",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797512425.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "造型师Doni Nahmias为运动员、电影明星与K-pop艺人做造型，自称仍是随性的人",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及造型师Doni Nahmias为运动员、电影明星和K-pop艺人做造型",
+      "原文称其“仍是随性的人”，未提供具体时间、地点、数据或具名来源"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：Doni Nahmias为运动员、电影明星和K-pop艺人做造型，他仍是随性的人。]",
+    "extracted_at": "2026-12-17T22:50:07.756047+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Oh Se Young Questions Sung Hoon’s True Intentions After Uncovering His AI Singer Project In “What A Boss Wants” Finale",
+    "url": "https://www.soompi.com/article/1898240wpp/oh-se-young-questions-sung-hoons-true-intentions-after-uncovering-his-ai-singer-project-in-what-a-boss-wants-finale",
+    "content": "“What a Boss Wants” has unveiled new stills ahead of its final episode! Based on a web novel, “What a Boss Wants” is a romance drama starring Sung Hoon as Kwon Do Hyuk, a chaebol boss with zero sense of taste who sets out to find a mysterious woman whose voice he heard on an&#8230; Continue reading Oh Se Young Questions Sung Hoon’s True Intentions After Uncovering His AI Singer Project In “What A Boss Wants” Finale\nThe post Oh Se Young Questions Sung Hoon’s True Intentions After Uncovering His AI Singer Project In “What A Boss Wants” Finale appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797503725.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《What A Boss Wants》大结局：吴世英发现成勋AI歌手项目后质问其真实意图",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "《What A Boss Wants》改编自网络小说，由成勋饰演财阀老板权道赫，讲述其寻找在电话中听到的神秘女声的故事。",
+      "剧集在最终集播出前公开了新剧照。",
+      "剧照内容为吴世英发现成勋的AI歌手项目后，质问其真实意图。"
+    ],
+    "summary_zh": "韩剧《What A Boss Wants》在最终集播出前公开了新剧照。该剧改编自网络小说，由成勋饰演财阀老板权道赫，讲述他寻找一位在电话中听到其声音的神秘女子的故事。在公开的剧照中，吴世英发现了成勋的AI歌手项目，并质问他的真实意图。",
+    "extracted_at": "2026-12-17T22:50:09.347227+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Watch: Kim Hee Ae Begins A Dangerous Romance With Noh Sang Hyun In New Drama “Gold Digger” Teaser",
+    "url": "https://www.soompi.com/article/1898120wpp/watch-kim-hee-ae-begins-a-dangerous-romance-with-noh-sang-hyun-in-new-drama-gold-digger-teaser",
+    "content": "The upcoming drama &#8220;Gold Digger&#8221; has released its first teaser! A Korean remake of the British series of the same name, “Gold Digger” tells the story of a successful middle-aged woman who is approached by a dangerously charming younger man, leaving her to question whether his intentions are driven by love or deception. The drama&#8230; Continue reading Watch: Kim Hee Ae Begins A Dangerous Romance With Noh Sang Hyun In New Drama &#8220;Gold Digger&#8221; Teaser\nThe post Watch: Kim Hee Ae Begins A Dangerous Romance With Noh Sang Hyun In New Drama &#8220;Gold Digger&#8221; Teaser appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797502275.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "金喜爱×卢尚贤新剧《Gold Digger》首支预告公开，危险年下恋情开启",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "新剧《Gold Digger》公开首支预告片",
+      "该剧为同名英国剧集的韩国翻拍版",
+      "剧情讲述一名成功的中年女性被一名危险迷人的年轻男性接近，令她不得不质疑对方动机是爱还是欺骗",
+      "主演为金喜爱与卢尚贤"
+    ],
+    "summary_zh": "韩剧《Gold Digger》公开首支预告片。该剧翻拍自同名英国剧集，讲述一名成功的中年女性被一名危险迷人的年轻男性接近，令她不得不怀疑对方的动机究竟是爱还是欺骗。该剧由金喜爱与卢尚贤主演。",
+    "extracted_at": "2026-12-17T22:50:10.646828+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Hwang Jung Min, Yum Jung Ah, And More Get Swept Up In Cultural Artifacts Smuggling Case In “Mission: Cross 2”",
+    "url": "https://www.soompi.com/article/1898108wpp/hwang-jung-min-yum-jung-ah-and-more-get-swept-up-in-cultural-artifacts-smuggling-case-in-mission-cross-2",
+    "content": "Netflix’s original film “Mission: Cross 2” has unveiled new stills featuring its cast! “Mission: Cross” tells the story of Park Kang Mu (Hwang Jung Min), a former secret agent who is now living as a househusband while hiding his past from his wife Mi Seon (Yum Jung Ah), a detective in the violent crimes unit.&#8230; Continue reading Hwang Jung Min, Yum Jung Ah, And More Get Swept Up In Cultural Artifacts Smuggling Case In “Mission: Cross 2”\nThe post Hwang Jung Min, Yum Jung Ah, And More Get Swept Up In Cultural Artifacts Smuggling Case In “Mission: Cross 2” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797500882.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "黄政民、廉晶雅等卷入文物走私案，《Mission: Cross 2》公开新剧照",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "Netflix原创电影《Mission: Cross 2》公开了主演阵容的新剧照",
+      "《Mission: Cross》讲述前秘密特工朴江武（黄政民饰）隐藏过去、以家庭主夫身份生活，与暴力犯罪调查组刑警妻子美善（廉晶雅饰）之间的故事",
+      "《Mission: Cross 2》剧情涉及黄政民、廉晶雅等角色卷入文物走私案"
+    ],
+    "summary_zh": "Netflix原创电影《Mission: Cross 2》公开了新剧照，主演黄政民、廉晶雅等亮相。该片为《Mission: Cross》续作，前作讲述前秘密特工朴江武（黄政民饰）隐藏过去、以家庭主夫身份生活，与暴力犯罪调查组刑警妻子美善（廉晶雅饰）之间的故事。续集中，黄政民、廉晶雅等角色将卷入文物走私案。",
+    "extracted_at": "2026-12-17T22:50:12.113551+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Watch: Cha Seung Won And Kim Do Hoon Team Up To Catch A Traitor In “Retired Personnel Management” Teaser",
+    "url": "https://www.soompi.com/article/1898193wpp/watch-cha-seung-won-and-kim-do-hoon-team-up-to-catch-a-traitor-in-retired-personnel-management-teaser",
+    "content": "tvN’s upcoming drama “Retired Personnel Management” has unveiled a highlight video! “Retired Personnel Management” follows Kim Chul Soo (Cha Seung Won), a former National Intelligence Service (NIS) black agent who now runs a neighborhood car wash, and Go Yo Han (Kim Do Hoon), a former field agent who gets assigned to the Retired Agents Management&#8230; Continue reading Watch: Cha Seung Won And Kim Do Hoon Team Up To Catch A Traitor In “Retired Personnel Management” Teaser\nThe post Watch: Cha Seung Won And Kim Do Hoon Team Up To Catch A Traitor In “Retired Personnel Management” Teaser appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797500574.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "车胜元、金度勋《退休人员管理》预告公开，联手追查叛徒",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "tvN 新剧《退休人员管理》公开了 highlight 视频（预告片）",
+      "剧情设定：车胜元饰演前国家情报院（NIS）黑色要员金哲秀，现经营社区洗车店",
+      "金度勋饰演前现场要员高耀汉，被分配到退休要员管理部门",
+      "预告内容为两人联手追查叛徒"
+    ],
+    "summary_zh": "tvN 新剧《退休人员管理》公开 highlight 视频。该剧讲述前国家情报院黑色要员金哲秀（车胜元饰）如今经营社区洗车店，与前现场要员高耀汉（金度勋饰）被分配到退休要员管理部门后联手追查叛徒的故事。",
+    "extracted_at": "2026-12-17T22:50:13.658947+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Watch: Lee Min Ki, Kwak Sun Young, Jisung, And More Balance Fun And Hard Work On Set Of “Crash 2”",
+    "url": "https://www.soompi.com/article/1898062wpp/watch-lee-min-ki-kwak-sun-young-jisung-and-more-balance-fun-and-hard-work-on-set-of-crash-2",
+    "content": "“Crash 2” has released a new making-of video! “Crash 2” is the second installment of the hit 2024 drama “Crash,” which made history as the first Korean drama to focus on traffic crime investigations. In “Crash 2,” the Traffic Crime Investigation (T.C.I.) team from Namgang Police Station evolves into a regional investigative unit under the&#8230; Continue reading Watch: Lee Min Ki, Kwak Sun Young, Jisung, And More Balance Fun And Hard Work On Set Of “Crash 2”\nThe post Watch: Lee Min Ki, Kwak Sun Young, Jisung, And More Balance Fun And Hard Work On Set Of “Crash 2” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797499625.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《Crash 2》公开花絮：李民基、郭善英、Jisung等片场兼顾欢乐与敬业",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "《Crash 2》发布新幕后花絮视频",
+      "《Crash 2》是2024年热门剧《Crash》的第二季；《Crash》是首部聚焦交通犯罪调查的韩剧",
+      "《Crash 2》中，南江警察局交通犯罪调查组（T.C.I.）升级为地区调查单位",
+      "花絮涉及演员李民基、郭善英、Jisung等"
+    ],
+    "summary_zh": "《Crash 2》公开新幕后花絮视频，展示李民基、郭善英、Jisung等演员在片场兼顾欢乐与敬业的状态。《Crash 2》是2024年热门剧《Crash》的第二季，前作是首部聚焦交通犯罪调查的韩剧；本季中南江警察局交通犯罪调查组（T.C.I.）升级为地区调查单位。",
+    "extracted_at": "2026-12-17T22:50:15.578221+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Heo Joon Ho Keeps A Close Eye On Suzy As A Ruthless Vampire Hunter In “Portraits Of Delusion”",
+    "url": "https://www.soompi.com/article/1898076wpp/heo-joon-ho-keeps-a-close-eye-on-suzy-as-a-ruthless-vampire-hunter-in-portraits-of-delusion",
+    "content": "Upcoming drama “Portraits of Delusion” has unveiled new stills featuring Heo Joon Ho in character! Based on a popular webtoon, “Portraits of Delusion” is a vampire mystery thriller set in 1935 Gyeongseong. Kim Seon Ho stars as Yun Iho, an artist commissioned to paint the portrait of the reclusive Song Jeong Hwa (Suzy), a mysterious&#8230; Continue reading Heo Joon Ho Keeps A Close Eye On Suzy As A Ruthless Vampire Hunter In “Portraits Of Delusion”\nThe post Heo Joon Ho Keeps A Close Eye On Suzy As A Ruthless Vampire Hunter In “Portraits Of Delusion” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797498051.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "许峻豪《Portraits of Delusion》新剧照公开 饰演冷酷吸血鬼猎人紧盯秀智",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "新剧《Portraits of Delusion》公开许峻豪（Heo Joon Ho）的角色剧照",
+      "该剧改编自人气网漫，为吸血鬼悬疑惊悚题材，背景设定在1935年京城",
+      "金宣虎（Kim Seon Ho）饰演画家尹伊浩（Yun Iho），受委托为隐居的宋贞花（Song Jeong Hwa，秀智饰）绘制肖像",
+      "许峻豪在剧中饰演冷酷的吸血鬼猎人，剧照中紧盯秀智"
+    ],
+    "summary_zh": "新剧《Portraits of Delusion》公开许峻豪的角色剧照。该剧改编自人气网漫，是一部以1935年京城为背景的吸血鬼悬疑惊悚剧。金宣虎饰演受委托为隐居的宋贞花（秀智饰）绘制肖像的画家尹伊浩，许峻豪则饰演冷酷的吸血鬼猎人，剧照中他紧盯秀智。",
+    "extracted_at": "2026-12-17T22:50:17.307084+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Watch: Jang Nara, Kim Hye Yoon, And More Have Fun Between Takes On Set Of “Good Partner 2”",
+    "url": "https://www.soompi.com/article/1898053wpp/watch-jang-nara-kim-hye-yoon-and-more-have-fun-between-takes-on-set-of-good-partner-2",
+    "content": "“Good Partner 2” has released a new making-of video! SBS’s “Good Partner 2” tells the story of Cha Eun Kyung (Jang Nara), a star lawyer for whom divorce is her calling, and Kang Hye Seong (Kim Hye Yoon), an experienced lawyer who is serious about divorce, becoming one another’s “good partner.” The newly released behind-the-scenes&#8230; Continue reading Watch: Jang Nara, Kim Hye Yoon, And More Have Fun Between Takes On Set Of “Good Partner 2”\nThe post Watch: Jang Nara, Kim Hye Yoon, And More Have Fun Between Takes On Set Of “Good Partner 2” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797497678.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《好搭档2》公开花絮：张娜拉、金惠奫等片场互动",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "SBS 剧集《好搭档2》公开了新的幕后花絮视频",
+      "《好搭档2》讲述明星律师车恩京（张娜拉 饰）与资深律师姜惠成（金惠奫 饰）成为彼此“好搭档”的故事",
+      "花絮视频展示了张娜拉、金惠奫等演员在拍摄间隙的互动"
+    ],
+    "summary_zh": "SBS 剧集《好搭档2》发布最新幕后花絮视频。该剧讲述明星律师车恩京（张娜拉 饰）与资深律师姜惠成（金惠奫 饰）成为彼此“好搭档”的故事。新公开的花絮展示了张娜拉、金惠奫等演员在拍摄间隙的互动。",
+    "extracted_at": "2026-12-17T22:50:19.437642+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Kang Hoon, Cho Hyun Chul, And Kim Jung Jin Prepare For Their Final Performance After 10 Years Together In “Happy Anding”",
+    "url": "https://www.soompi.com/article/1898205wpp/kang-hoon-cho-hyun-chul-and-kim-jung-jin-prepare-for-their-final-performance-after-10-years-together-in-happy-anding",
+    "content": "“Happy Anding” has unveiled new stills ahead of its final episode! “Happy Anding” is a coming-of-age drama about three comedians, Kang Tae Gu (Kang Hoon), Kim Nam Il (Cho Hyun Chul), and Han Jun Seo (Kim Jung Jin), who have spent 10 years struggling to make a name for themselves. After encountering a mysterious woman,&#8230; Continue reading Kang Hoon, Cho Hyun Chul, And Kim Jung Jin Prepare For Their Final Performance After 10 Years Together In “Happy Anding”\nThe post Kang Hoon, Cho Hyun Chul, And Kim Jung Jin Prepare For Their Final Performance After 10 Years Together In “Happy Anding” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797497341.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "姜勋、赵贤哲、金正镇《Happy Anding》终映在即，公开10年搭档最后演出剧照",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "韩剧《Happy Anding》在最终集播出前公开了新剧照",
+      "该剧是一部成长剧，讲述三位喜剧演员姜泰九（姜勋饰）、金南一（赵贤哲饰）、韩俊瑞（金正镇饰）为成名奋斗10年的故事",
+      "剧情中三人遇到一位神秘女子后展开后续发展",
+      "三位主演在剧中合作10年，即将迎来最后一场演出"
+    ],
+    "summary_zh": "韩剧《Happy Anding》在最终集播出前公开了新剧照。该剧讲述姜泰九（姜勋饰）、金南一（赵贤哲饰）、韩俊瑞（金正镇饰）三位喜剧演员为成名奋斗10年的成长故事，三人遇到一位神秘女子后剧情展开。此次公开的剧照聚焦三位主演在合作10年后准备最后一场演出的场景。",
+    "extracted_at": "2026-12-17T22:50:21.161075+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Kim Seon Ho And Kim Yun Seok Dish On Working Together In New Drama “My Ghostly Running Mate”",
+    "url": "https://www.soompi.com/article/1898038wpp/kim-seon-ho-and-kim-yun-seok-dish-on-working-together-in-new-drama-my-ghostly-running-mate",
+    "content": "Kim Yun Seok and Kim Seon Ho have shared their thoughts on working together in “My Ghostly Running Mate”! Based on a popular web novel, “My Ghostly Running Mate” will follow the unlikely partnership between Goo Young Jin (Kim Yun Seok), a veteran politician who returns to the past as a ghost, and Cha Jae&#8230; Continue reading Kim Seon Ho And Kim Yun Seok Dish On Working Together In New Drama “My Ghostly Running Mate”\nThe post Kim Seon Ho And Kim Yun Seok Dish On Working Together In New Drama “My Ghostly Running Mate” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797495097.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "金宣虎与金允石谈新剧《我的幽灵跑伴》合作感想",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "金允石与金宣虎就合作新剧《My Ghostly Running Mate》分享了感想",
+      "该剧改编自人气网络小说",
+      "剧情围绕资深政治家具英镇（金允石饰）以幽灵身份回到过去，与车宰（角色名未完整）展开意外合作"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：金允石与金宣虎分享了在《My Ghostly Running Mate》中合作的感想。该剧改编自人气网络小说，讲述资深政治家具英镇（金允石饰）以幽灵身份回到过去，与车宰（角色名未完整）展开意外合作的故事。]",
+    "extracted_at": "2026-12-17T22:50:23.238421+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Riize's Shotaro voted K-pop artist most likely to bring luck during exams - Korea JoongAng Daily",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjR3V1N1SlhWVlR0NEU0Tll5a0w0a29iME1zeXdyeUdFcVBzVVNXckNHajZYalFsZXc1ZjVwYnZPQjFOeHlzWGJWLXljYUxraG5GM2FhMDBaQmVoYVhOQ3RnMUdGZ01mYUNnQXF3b0M2QzVZQV9XV3BIbmxwRmU5YnMtcFl0LURnb21QcnZqQmtfMHpNSTEzT2lCeS02Y184UlZUYWNjdUNvLS0zTHBicTdodHB6eUd2RnB3UHhSS3RlWm1WLThFXw?oc=5",
+    "content": "Riize's Shotaro voted K-pop artist most likely to bring luck during exams Korea JoongAng Daily",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797491788.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "RIIZE成员Shotaro被票选为考试期间最想祈求好运的K-pop艺人",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "RIIZE成员Shotaro在投票中获选为考试期间最能带来好运的K-pop艺人",
+      "原文来源为韩国《中央日报》（Korea JoongAng Daily）"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：RIIZE成员Shotaro被票选为考试期间最有可能带来好运的K-pop艺人。]",
+    "extracted_at": "2026-12-17T22:50:25.096985+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Go Soo Cooks A Special Dinner For Park Min Young In “Nine To Six”",
+    "url": "https://www.soompi.com/article/1898166wpp/go-soo-cooks-a-special-dinner-for-park-min-young-in-nine-to-six",
+    "content": "“Nine to Six” has unveiled new stills ahead of its upcoming episode! “Nine to Six” is a romance drama starring Park Min Young as Kang Yi Ji, a workaholic who has long put her love life on the back burner due to her intense focus on work. After meeting the thoughtful and warm-hearted Han Sun&#8230; Continue reading Go Soo Cooks A Special Dinner For Park Min Young In “Nine To Six”\nThe post Go Soo Cooks A Special Dinner For Park Min Young In “Nine To Six” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797490177.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "高洙为朴敏英准备特别晚餐，《Nine to Six》新剧照公开",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "韩剧《Nine to Six》在即将播出的新一集前公开了最新剧照",
+      "剧照内容为高洙为朴敏英饰演的角色准备特别晚餐",
+      "朴敏英在剧中饰演工作狂姜伊智（Kang Yi Ji），因专注工作而长期忽视恋爱生活",
+      "姜伊智遇到细心温暖的韩善（Han Sun）后展开故事"
+    ],
+    "summary_zh": "韩剧《Nine to Six》在下一集播出前公开了新剧照，画面显示高洙为朴敏英饰演的角色准备特别晚餐。该剧是一部浪漫爱情剧，朴敏英饰演工作狂姜伊智，她因长期专注于工作而将恋爱生活搁置一旁，在遇到细心温暖的韩善后展开故事。",
+    "extracted_at": "2026-12-17T22:50:26.748689+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "New books chronicle K-pop groups, music industry - The Korea Times",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFIwd3ZIZWF6cE80bkVDN3FaaDlhVl9ZbW1ZSlotMjBCTkQzUXRGUXFwdVluYmdjZXJ2YTdXbTJTSzFSYTJxckVPV0RjYUVuSFlsLS16TzZVVWtobWxyREpVNGd0YTc1d3F5UFY3bU1CSTAzamEyelJtdFNnUVczaXN5R01BZ2l2N1FidkpvRFNOVHQ3UW81NWZHdW9kV042dTNn0gGoAUFVX3lxTE1Fb0ktRGZFZzZYUlJFQ2E1Z1BCa3hlc1RmdEM3aUVzaFRQNUZyYWR1T2FNRnoza2pLZmpKUXhDbXUwMDd4ek9nYmJzY1lpT2oyaFpCUURIVC1GMmo0QTIwd2JOeEpyR1psVXplalF6c0dqOE4waVdRalVMRXJxSm5nWjBuSy0zd1ozQXFtb2s5V0E4R2FEaHQzZDBqbEhjUFVYdHRqcnN0Tg?oc=5",
+    "content": "New books chronicle K-pop groups, music industry The Korea Times",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797490083.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《The Korea Times》报道：新书梳理K-pop组合与音乐产业",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及有新书出版，内容涉及K-pop组合与音乐产业",
+      "原文未提及书名、作者、出版社、出版日期或具体组合名称"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：New books chronicle K-pop groups, music industry]",
+    "extracted_at": "2026-12-17T22:50:27.810131+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Lee Jun Hyuk Wages A Fierce Battle Against Evil In New Drama “EXCITATIO”",
+    "url": "https://www.soompi.com/article/1898026wpp/lee-jun-hyuk-wages-a-fierce-battle-against-evil-in-new-drama-excitatio",
+    "content": "SBS’s upcoming Friday-Saturday drama “EXCITATIO” has unveiled new stills featuring Lee Jun Hyuk in character! Set in the brutal world of Korea’s fiercely competitive college entrance exam system, “EXCITATIO” follows students who become obsessed with improving their grades and are lured by a mysterious stimulant that awakens strange supernatural abilities. As their classmates begin to&#8230; Continue reading Lee Jun Hyuk Wages A Fierce Battle Against Evil In New Drama “EXCITATIO”\nThe post Lee Jun Hyuk Wages A Fierce Battle Against Evil In New Drama “EXCITATIO” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797488891.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "李浚赫新剧《EXCITATIO》公开剧照 饰演角色与邪恶展开激烈斗争",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "SBS 新金土剧《EXCITATIO》公开了李浚赫的角色剧照",
+      "该剧以韩国竞争激烈的大学入学考试体系为背景",
+      "剧情讲述学生们沉迷于提高成绩，并被一种能唤醒奇怪超自然能力的神秘兴奋剂所诱惑",
+      "李浚赫在剧中与邪恶展开激烈斗争"
+    ],
+    "summary_zh": "SBS 新金土剧《EXCITATIO》公开了李浚赫的角色剧照。该剧以韩国竞争激烈的大学入学考试体系为背景，讲述学生们沉迷于提高成绩，并被一种能唤醒奇怪超自然能力的神秘兴奋剂所诱惑的故事。李浚赫在剧中饰演的角色将与邪恶展开激烈斗争。",
+    "extracted_at": "2026-12-17T22:50:29.477745+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "K-Pop Night 2026 — Generations Unite Through Dance in Santa Ana - The Korea Daily",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sQk9oOTR3aVBZaGF0TXZMZ3BHR29zZTJvck0xTGt6aUVILW54N2hrMlZDRDdLUDdvZm1GRG1CRFRYMTBxWFNsdXVFenJiY180YjVlVkpn?oc=5",
+    "content": "K-Pop Night 2026 — Generations Unite Through Dance in Santa Ana The Korea Daily",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797488191.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "K-Pop Night 2026 圣安娜举行，跨世代舞者同台共舞",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "活动名称：K-Pop Night 2026",
+      "地点：美国加州圣安娜（Santa Ana）",
+      "主题：不同世代通过舞蹈联结（Generations Unite Through Dance）",
+      "来源：The Korea Daily"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：K-Pop Night 2026 在圣安娜举行，不同世代通过舞蹈联结。]",
+    "extracted_at": "2026-12-17T22:50:31.046026+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Youn Yuh Jung And Claudia Kim In Talks For New Family Sitcom By “Family By Choice” Director",
+    "url": "https://www.soompi.com/article/1898164wpp/youn-yuh-jung-and-claudia-kim-in-talks-for-new-family-sitcom-by-family-by-choice-director",
+    "content": "Youn Yuh Jung and Claudia Kim may be teaming up for an upcoming Disney+ sitcom! On December 17, JTBC Entertainment News reported that Youn Yuh Jung and Claudia Kim will star in the upcoming Disney+ sitcom “Mama Lee” (literal title). In response to the report, a representative of the production company stated, “It’s currently under&#8230; Continue reading Youn Yuh Jung And Claudia Kim In Talks For New Family Sitcom By “Family By Choice” Director\nThe post Youn Yuh Jung And Claudia Kim In Talks For New Family Sitcom By “Family By Choice” Director appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797487887.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "尹汝贞与金秀贤（Claudia Kim）洽谈出演Disney+家庭情景喜剧《Mama Lee》",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "12月17日，JTBC娱乐新闻报道尹汝贞与Claudia Kim将主演Disney+情景喜剧《Mama Lee》（暂译）。",
+      "制作公司相关人士回应称：“目前正在协商中……”（原文后续内容被截断）。",
+      "该剧导演曾执导《Family by Choice》。"
+    ],
+    "summary_zh": "12月17日，JTBC娱乐新闻报道称，尹汝贞与Claudia Kim（金秀贤）正在洽谈出演Disney+家庭情景喜剧《Mama Lee》（暂译）。该剧由曾执导《Family by Choice》的导演执导。制作公司相关人士回应表示：“目前正在协商中……”（原文后续内容被截断）。",
+    "extracted_at": "2026-12-17T22:50:32.608826+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "NCT’s Taeyong Announces Solo Asia Tour + New Solo Album In 2027",
+    "url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
+    "content": "NCT’s Taeyong is gearing up for a new solo Asia tour! On December 17, Taeyong announced the dates and cities for his upcoming concert tour “TY TRACK Ⅱ-PA:JANG,” which will kick off in Seoul next February before traveling to six other cities across Asia for a total of nine shows. The tour will begin with&#8230; Continue reading NCT’s Taeyong Announces Solo Asia Tour + New Solo Album In 2027\nThe post NCT’s Taeyong Announces Solo Asia Tour + New Solo Album In 2027 appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797485567.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "NCT泰容宣布2027年个人亚洲巡演及新个人专辑",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "12月17日，NCT成员泰容公布个人巡演“TY TRACK Ⅱ-PA:JANG”的日期与城市",
+      "巡演将于明年2月在首尔启动，随后前往亚洲其他6个城市，共9场演出",
+      "泰容同时宣布将于2027年发行新个人专辑"
+    ],
+    "summary_zh": "NCT成员泰容于12月17日宣布个人亚洲巡演“TY TRACK Ⅱ-PA:JANG”的日程。巡演将于明年2月在首尔开跑，之后前往亚洲其他6个城市，共计9场演出。泰容同时宣布将于2027年推出新个人专辑。",
+    "extracted_at": "2026-12-17T22:50:34.197427+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Why Seoul's 'KPop Demon Hunters' landmark is at center of UNESCO dispute - The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kYUNaMkF0N2ZEalozNjFhZnFfc28xU1ZzNDRyS1VzYU1UMDRsSFoxUlMwTDBZMzRnbVpldzZBM0JhREMxSER4cmFrWG43S2tleVM5OFA0MA?oc=5",
+    "content": "Why Seoul's 'KPop Demon Hunters' landmark is at center of UNESCO dispute The Korea Herald",
+    "published_at": "1217google-kpop",
+    "published_ts": 1797485558.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "首尔《KPop Demon Hunters》地标成联合国教科文组织争议焦点",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及首尔一处与《KPop Demon Hunters》相关的地标处于联合国教科文组织争议中心，未提供具体地标名称、争议内容、时间或相关方声明"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：首尔一处与《KPop Demon Hunters》相关的地标成为联合国教科文组织争议的焦点]",
+    "extracted_at": "2026-12-17T22:50:35.534978+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Yoon Kyung Ho And Kim Hye Yoon Learn To Work Together Despite Their Hilarious Age Mix-Up In “Teen Cop”",
+    "url": "https://www.soompi.com/article/1898101wpp/yoon-kyung-ho-and-kim-hye-yoon-learn-to-work-together-despite-their-hilarious-age-mix-up-in-teen-cop",
+    "content": "The upcoming film “Teen Cop” has unveiled two new stills showcasing the chemistry between Yoon Kyung Ho and Kim Hye Yoon! “Teen Cop” is a comedy-action film about an undeniably youthful-looking detective and a high school student who has looked mature since birth, as the two become entangled in an unexpected incident. The newly released&#8230; Continue reading Yoon Kyung Ho And Kim Hye Yoon Learn To Work Together Despite Their Hilarious Age Mix-Up In “Teen Cop”\nThe post Yoon Kyung Ho And Kim Hye Yoon Learn To Work Together Despite Their Hilarious Age Mix-Up In “Teen Cop” appeared first on Soompi.",
+    "published_at": "1217soompi",
+    "published_ts": 1797482340.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "尹敬浩与金惠奫在《Teen Cop》中因年龄乌龙学会合作",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "电影《Teen Cop》公开两张新剧照，展示尹敬浩与金惠奫的化学反应",
+      "《Teen Cop》是一部喜剧动作片，讲述一名看起来非常年轻的侦探和一名从小长相成熟的高中生因意外事件纠缠在一起的故事",
+      "原文未提及具体上映日期、票房数据或制作公司信息"
+    ],
+    "summary_zh": "即将上映的电影《Teen Cop》公开了两张新剧照，展示尹敬浩与金惠奫之间的化学反应。该片是一部喜剧动作片，讲述一名看起来非常年轻的侦探和一名从小长相成熟的高中生因意外事件纠缠在一起的故事。原文未提及具体上映日期、票房数据或制作公司信息。",
+    "extracted_at": "2026-12-17T22:50:37.996138+08:00"
+  },
+  {
     "source_id": "soompi",
     "source_name": "Soompi",
     "l1_tab": "韩娱",
@@ -12,17 +514,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "具教焕、徐玄、刘在明、朴明勋《Seeking the King》公开新剧照，宁静乡村生活出现转折",
-    "source_type": "韩剧",
+    "title_zh": "具教焕、徐玄、刘在明、朴明勋《Seeking the King》公开新剧照，DMZ村庄平静生活出现转折",
+    "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
-      "电影《Seeking the King》公开了具教焕、少女时代徐玄、刘在明、朴明勋的新剧照",
+      "电影《Seeking the King》公开具教焕、少女时代徐玄、刘在明、朴明勋的新剧照",
       "《Seeking the King》是一部科幻电影，讲述军医金道镇（具教焕饰）与非军事区（DMZ）村庄居民的冒险故事",
-      "剧照展现四位角色宁静的乡村生活出现不寻常转折"
+      "剧照展现四位角色在乡村的平静生活出现不寻常转折"
     ],
-    "summary_zh": "电影《Seeking the King》公开了具教焕、少女时代徐玄、刘在明、朴明勋的新剧照。该片为科幻题材，讲述军医金道镇（具教焕饰）与非军事区（DMZ）村庄居民展开冒险的故事。新剧照呈现了四位角色宁静乡村生活出现不寻常转折的画面。",
-    "extracted_at": "2026-12-17T12:29:40.734760+08:00"
+    "summary_zh": "即将上映的科幻电影《Seeking the King》公开了具教焕、少女时代成员徐玄、刘在明和朴明勋的新剧照。该片讲述军医金道镇（具教焕饰）与非军事区（DMZ）村庄居民展开冒险的故事。新剧照呈现了四位角色在乡村的平静生活出现不寻常转折的画面。",
+    "extracted_at": "2026-12-17T22:50:39.824371+08:00"
   },
   {
     "source_id": "soompi",
@@ -44,11 +546,11 @@
     "facts_list": [
       "12月16日，裴珍映正式宣布个人回归计划",
       "裴珍映将于12月29日下午6点发行首张单曲专辑《26》",
-      "此次回归距离其个人出道曲《STILL YOUNG》发行已超过一年",
-      "裴珍映同时公开了《26》的预告内容"
+      "此次回归距离其个人出道曲《STILL YOUNG》已超过一年",
+      "裴珍映同时公开了《26》的预告"
     ],
-    "summary_zh": "裴珍映于12月16日正式宣布将进行首次个人回归，距离其个人出道曲《STILL YOUNG》发行已超过一年。他将于12月29日下午6点发行首张单曲专辑《26》，并同步公开了预告内容。",
-    "extracted_at": "2026-12-17T12:29:41.835719+08:00"
+    "summary_zh": "裴珍映于12月16日正式宣布将进行首次个人回归，距离其个人出道曲《STILL YOUNG》发行已超过一年。他将于12月29日下午6点发行首张单曲专辑《26》，并同步公开了预告。",
+    "extracted_at": "2026-12-17T22:50:41.035657+08:00"
   },
   {
     "source_id": "soompi",
@@ -63,17 +565,16 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "金宇硕与姜娜言确认结束两年恋情 所属社承认分手",
+    "title_zh": "金宇硕与姜娜言确认结束两年恋情",
     "source_type": "韩娱",
     "risk_level": "中",
     "is_blurred": false,
     "facts_list": [
-      "12月17日，金宇硕所属社Blitzway Entertainment确认两人已分手，表示“确实已经分手”。",
-      "金宇硕与姜娜言因共同出演电视剧《Social Savvy Class 101》相识，随后公开恋情。",
-      "两人交往两年后分手。"
+      "2024年12月17日，金宇硕所属社Blitzway Entertainment确认两人已分手，声明原文为“It's true that they have broken up.”",
+      "金宇硕与姜娜言因共同出演电视剧《Social Savvy Class 101》相识，随后公开恋情，交往约两年。"
     ],
-    "summary_zh": "金宇硕与姜娜言在交往两年后分手。12月17日，金宇硕所属社Blitzway Entertainment向媒体确认：“确实已经分手。”两人最初因共同出演电视剧《Social Savvy Class 101》而相识，之后公开恋情。",
-    "extracted_at": "2026-12-17T12:29:43.518548+08:00"
+    "summary_zh": "12月17日，金宇硕所属社Blitzway Entertainment确认金宇硕与姜娜言已分手，声明称“两人确实已经分手”。两人因共同出演电视剧《Social Savvy Class 101》相识并公开恋情，交往约两年后结束关系。",
+    "extracted_at": "2026-12-17T22:50:42.539788+08:00"
   },
   {
     "source_id": "soompi",
@@ -88,18 +589,18 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "12月电影演员品牌声誉排名公布：全度妍登顶",
+    "title_zh": "12月电影演员品牌声誉排名公布：全度妍居首",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
       "韩国企业评价研究所公布12月电影演员品牌声誉排名",
-      "排名基于对100位人气电影演员的消费者参与、媒体报道、互动和社区认知指数的分析",
-      "数据采集时间为11月17日至12月17日",
+      "排名基于对100位人气电影明星的消费者参与、媒体报道、互动和社区认知指数的分析",
+      "数据收集时间为11月17日至12月17日",
       "全度妍位列本月榜单第一"
     ],
-    "summary_zh": "韩国企业评价研究所公布了12月电影演员品牌声誉排名。该排名通过分析100位人气电影演员的消费者参与、媒体报道、互动和社区认知指数得出，数据采集自11月17日至12月17日。全度妍在本月榜单中排名第一。",
-    "extracted_at": "2026-12-17T12:29:44.712416+08:00"
+    "summary_zh": "韩国企业评价研究所公布了12月电影演员品牌声誉排名，该排名通过分析100位人气电影明星的消费者参与、媒体报道、互动和社区认知指数得出，数据收集时间为11月17日至12月17日。全度妍在本月榜单中排名第一。",
+    "extracted_at": "2026-12-17T22:50:43.942332+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -114,19 +615,19 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "AHOF、BGYO与Maki将于2027年1月16日同台亮相马尼拉IdolFest",
+    "title_zh": "AHOF、BGYO与Maki将于2027年1月16日同台亮相Araneta Coliseum「IAM NEXT: IdolFest」",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
-      "K-pop组合AHOF、P-pop组合BGYO与创作歌手Maki将同台演出",
-      "演出名称为“IAM NEXT: IdolFest”",
-      "演出地点为菲律宾马尼拉的Araneta Coliseum",
-      "演出日期为2027年1月16日",
+      "K-pop组合AHOF将参加「IAM NEXT: IdolFest」演出",
+      "P-pop组合BGYO将参加「IAM NEXT: IdolFest」演出",
+      "创作歌手Maki将参加「IAM NEXT: IdolFest」演出",
+      "演出地点为Araneta Coliseum，时间为2027年1月16日",
       "原文称完整报道见评论区（Facebook）"
     ],
-    "summary_zh": "据Facebook发布的资讯，K-pop组合AHOF、P-pop组合BGYO与创作歌手Maki将于2027年1月16日在菲律宾马尼拉Araneta Coliseum举行的“IAM NEXT: IdolFest”上同台演出。原文未提及票价、主办方或更多出演阵容，仅注明完整报道见评论区。",
-    "extracted_at": "2026-12-17T12:29:46.046110+08:00"
+    "summary_zh": "K-pop组合AHOF、P-pop组合BGYO与创作歌手Maki将于2027年1月16日在Araneta Coliseum同台演出「IAM NEXT: IdolFest」。原文未提及更多演出细节，仅注明完整报道见Facebook评论区。",
+    "extracted_at": "2026-12-17T22:50:45.301073+08:00"
   },
   {
     "source_id": "soompi",
@@ -147,34 +648,35 @@
     "is_blurred": false,
     "facts_list": [
       "12月17日，KINGKONG by STARSHIP宣布金景南将出演SBS新剧《花是诱饵》（直译）。",
-      "该剧改编自人气网络小说，由禹棹焕和蔡秀彬主演。"
+      "该剧改编自人气网络小说，由禹棹焕和蔡秀彬主演。",
+      "所属社表示：\"请期待金景南在新作品中的回归。\""
     ],
-    "summary_zh": "12月17日，KINGKONG by STARSHIP官方宣布演员金景南确定加盟SBS新剧《花是诱饵》（直译）。该剧改编自人气网络小说，是一部浪漫爱情剧，此前已确定由禹棹焕和蔡秀彬主演。所属社表示请期待金景南在新作品中的回归。",
-    "extracted_at": "2026-12-17T12:29:47.713133+08:00"
+    "summary_zh": "12月17日，KINGKONG by STARSHIP官方宣布演员金景南确定出演SBS新剧《花是诱饵》（直译）。该剧改编自人气网络小说，是一部浪漫爱情剧，此前已确定由禹棹焕和蔡秀彬主演。所属社表示请观众期待金景南在新作品中的表现。",
+    "extracted_at": "2026-12-17T22:50:46.664943+08:00"
   },
   {
     "source_id": "google-kpop",
     "source_name": "Google News",
     "l1_tab": "韩娱",
-    "title": "TWS Sweeps Year-End Lists With Best K-Pop Songs - 조선일보",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY1Z6aEdoN2RhR3p0VE9ESTNkRnQzODRGaWFMampCU1BHdXJ5WVdsWEhQa1o2Q0hLUk9ybmUxeEpscnhMQ01fVVpSVEVsQWZPa0J0b1hTb2ExTjBLLW5pSm9QQVBTQkFzeU9ubFMyMldfb0RGTURpamp1SHduZFpDaENCX2V1U09wVmUtUVB3?oc=5",
-    "content": "TWS Sweeps Year-End Lists With Best K-Pop Songs 조선일보",
+    "title": "Vans x ‘KPop Demon Hunters’ Third Collection: Product Details And Prices - AugustMan Singapore",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNl83VTlrUjRaTVB5OHJuZWNhc0pRbGpkLV9iM2tWMXNBWVNBOG1oM21kT0VNM3FVd2h5X2ZkY1dJY2h3b3JRdlNQN1RaU2FoV2Y5M0REaHdPemJuVzc5Y2cweUtIWXJ6TVBkcXQtT2FIMWtoZ2l1eDRrUlEtMDZLQjRpbkdYWGt4U2FJVU5rTGI2Z9IBlwFBVV95cUxQSzRvVHpUamV1X2xDejI3clBtbGs5Szdsb2VDYjJyWDhWMDY0RG5sdDc3Vm9IUEVHaWlQSGJpLU5KZkFmUzMtOXRVU01lNnhlQ1h1R0Z5SjlBdS1ESDN1OTFOelFUMmpzTGNaTFNCU2o4SUpTc3JEQUs0bGQxUlV1dW50bE9iZVlFcVU2U196N3Q3ak1TVExZ?oc=5",
+    "content": "Vans x ‘KPop Demon Hunters’ Third Collection: Product Details And Prices AugustMan Singapore",
     "published_at": "1217google-kpop",
-    "published_ts": 1797474610.0,
+    "published_ts": 1797474412.0,
     "category": "韩娱",
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "TWS 入选多家年终榜单最佳 K-pop 歌曲",
+    "title_zh": "Vans 与《KPop Demon Hunters》推出第三波联名系列，公布产品细节与价格",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文仅称 TWS 入选年终榜单的“最佳 K-pop 歌曲”名单，未提及具体榜单名称、入选歌曲名或排名",
-      "原文未提及具体时间、数据或具名来源"
+      "Vans 与《KPop Demon Hunters》推出第三波联名系列",
+      "原文提及该系列的产品细节与价格，但未给出具体产品名称、价格数字或发售日期"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：TWS 入选年终榜单的“最佳 K-pop 歌曲”名单]",
-    "extracted_at": "2026-12-17T12:29:48.702698+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：Vans 与《KPop Demon Hunters》推出第三波联名系列，并公布产品细节与价格。]",
+    "extracted_at": "2026-12-17T22:50:47.596897+08:00"
   },
   {
     "source_id": "soompi",
@@ -195,10 +697,11 @@
     "is_blurred": false,
     "facts_list": [
       "SBS 浪漫剧《Nine to Six》由朴敏英与 BTOB 陆星材主演，于 12 月 16 日进入后半程播出。",
-      "该剧最新一集创下自身最高收视率，但原文未给出具体收视数字。"
+      "该剧最新一集创下自身最高收视率，但原文未给出具体收视数字。",
+      "收视数据来源为 Nielsen Korea，原文仅称全国平均收视率，具体数值被截断。"
     ],
-    "summary_zh": "SBS 浪漫剧《Nine to Six》由朴敏英和 BTOB 陆星材主演，12 月 16 日播出进入后半程，最新一集收视率创下该剧自身最高纪录。原文引用 Nielsen Korea 数据，但未披露具体收视数字。",
-    "extracted_at": "2026-12-17T12:29:49.854569+08:00"
+    "summary_zh": "SBS 浪漫剧《Nine to Six》由朴敏英与 BTOB 陆星材主演，于 12 月 16 日进入后半程播出，最新一集创下该剧自身最高收视率。据 Nielsen Korea 数据，该集全国平均收视率创下新高，但原文未披露具体数字。",
+    "extracted_at": "2026-12-17T22:50:48.956063+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -219,10 +722,10 @@
     "is_blurred": true,
     "facts_list": [
       "原文仅提及TWS的《Call My Name》与《You, You》两首歌曲，并称其凸显TWS在2026年的全球K-pop成绩",
-      "原文未提供具体榜单排名、销量数字、日期、地点或具名来源"
+      "原文未提及具体榜单名次、国家/地区、销量、日期或具名来源"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：《Call My Name》与《You, You》凸显TWS在2026年的全球K-pop成绩]",
-    "extracted_at": "2026-12-17T12:29:50.814990+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：“Call My Name” and “You, You” Highlight TWS’s Global K-pop Success in 2026]",
+    "extracted_at": "2026-12-17T22:50:50.105911+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -242,10 +745,10 @@
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文仅提及TWS在2026年收官阶段获得多项全球K-pop荣誉，未列出具体奖项名称、颁奖机构、时间或数据"
+      "原文仅提及TWS在2026年收官阶段获得多项全球K-pop荣誉，未列出具体奖项名称、颁奖方、时间或数据"
     ],
     "summary_zh": "[原文未提及具体行为，仅称：TWS caps 2026 with wave of global K-pop honors]",
-    "extracted_at": "2026-12-17T12:29:51.947574+08:00"
+    "extracted_at": "2026-12-17T22:50:51.328020+08:00"
   },
   {
     "source_id": "soompi",
@@ -260,17 +763,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "朴宝剑正商谈出演新剧《Nana and I》，有望与秀智再合作",
+    "title_zh": "朴宝剑洽谈出演新剧《Nana and I》，有望与秀智再合作",
     "source_type": "韩剧",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
-      "12月17日，THEBLACKLABEL确认朴宝剑正在商谈出演电视剧《Nana and I》",
-      "《Nana and I》讲述两个逃离家庭的人互相照顾的故事",
-      "朴宝剑与秀智此前曾合作，此次有望再聚首"
+      "12月17日，THEBLACKLABEL确认朴宝剑正在洽谈出演电视剧《Nana and I》",
+      "《Nana and I》讲述两个逃离家庭的人最终照顾……（原文此处截断）",
+      "标题称朴宝剑有望与秀智在新剧中再合作"
     ],
-    "summary_zh": "12月17日，THEBLACKLABEL官方确认朴宝剑正在商谈出演新剧《Nana and I》。该剧讲述两个逃离家庭的人互相照顾的故事。朴宝剑与秀智此前有过合作，此次有望在剧中重逢。",
-    "extracted_at": "2026-12-17T12:29:53.023221+08:00"
+    "summary_zh": "12月17日，所属社THEBLACKLABEL确认朴宝剑正在洽谈出演电视剧《Nana and I》。该剧讲述两个逃离家庭的人最终照顾……（原文此处截断）。标题称朴宝剑有望与秀智在新剧中再合作。",
+    "extracted_at": "2026-12-17T22:50:52.562798+08:00"
   },
   {
     "source_id": "soompi",
@@ -285,16 +788,16 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "盘点薛仁雅6部韩剧：从《社内相亲》到《青春记录》的魅力角色",
+    "title_zh": "盘点薛仁雅6部韩剧：美貌、演技与魅力兼具",
     "source_type": "韩剧",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文为Soompi发布的盘点文章，标题提及薛仁雅（Seol In Ah）主演的6部韩剧",
-      "原文正文未展开具体剧名、播出时间、角色名或收视数据，仅称其以美貌、才华、个性及魅力令人喜爱"
+      "原文为Soompi发布的盘点类文章，标题为《6 K-Dramas That Will Make You Fall In Love With Seol In Ah》",
+      "原文仅泛称薛仁雅兼具美貌、才华、个性、魅力、笑容及挑战新事物的决心，未提及具体剧名、播出时间、收视数据或任何具名来源"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：6部韩剧会让你爱上薛仁雅]",
-    "extracted_at": "2026-12-17T12:29:54.184454+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：薛仁雅凭借美貌、才华、个性、魅力、笑容及不断挑战新事物的决心让人爱上她，并盘点其6部韩剧]",
+    "extracted_at": "2026-12-17T22:50:54.044743+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -315,34 +818,10 @@
     "is_blurred": true,
     "facts_list": [
       "Billboard 将 hrtz.wav 评选为 12 月 K-Pop Up & Comer（新星）",
-      "原文附有照片（Photos）"
+      "原文为图片报道，未提及具体活动、数据或具名来源"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：hrtz.wav 获 Billboard 评选为 12 月 K-Pop 新星（Up & Comer of the Month），并附有照片。]",
-    "extracted_at": "2026-12-17T12:29:55.535362+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "Baseball K-drama Gift is a one-man show for Kim Woo-bin | The Straits Times - newspaper - Magzter",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1VWbkRRSzV6MnFtbUJ1SHM2NnRoVkhVOTduNzA3ZXVLbmo2YUJOZ1g0TGtlZ0RESVBKdTF6aDN1ZFUxRjlRMUxPS2lhNUE3U1JRUDdEV3dFeTI5cDBCQ25jQ0dreEJmaWJ5NktUQmRXUzVlclVtM2lvU2lXTE1KMW5ISEF0bWpGLUdscUhZSVAxeWY0NS15Mk5kUFlsTVlMUGxxb2FwQU9zRjJQN09JZmdR?oc=5",
-    "content": "Baseball K-drama Gift is a one-man show for Kim Woo-bin | The Straits Times - newspaper Magzter",
-    "published_at": "1217google-kpop",
-    "published_ts": 1797457989.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "棒球题材韩剧《Gift》成金宇彬独角戏，新加坡《海峡时报》报道",
-    "source_type": "韩剧",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "原文仅提及棒球题材韩剧《Gift》为金宇彬的独角戏（one-man show）",
-      "来源为新加坡《海峡时报》（The Straits Times）在 Magzter 平台的报纸内容"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：棒球题材韩剧《Gift》是金宇彬的独角戏（one-man show）。]",
-    "extracted_at": "2026-12-17T12:29:56.501154+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：hrtz.wav 获 Billboard 评选为 12 月 K-Pop 新星（Up & Comer of the Month），并附图片报道。]",
+    "extracted_at": "2026-12-17T22:50:55.376076+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -364,10 +843,10 @@
     "facts_list": [
       "原文仅提及意大利总理焦尔吉娅·梅洛尼（Giorgia Meloni）的幼女向韩国、日本领导人写信",
       "信息来源为《南华早报》（South China Morning Post）",
-      "原文未提及写信时间、信件内容、收信人姓名及任何后续回应"
+      "原文未提及写信时间、信件内容、收信领导人姓名及任何后续回应"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：Giorgia Meloni’s young daughter writes notes to leaders of South Korea, Japan]",
-    "extracted_at": "2026-12-17T12:29:57.580315+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：意大利总理焦尔吉娅·梅洛尼的幼女向韩国和日本领导人写信，消息由《南华早报》报道。]",
+    "extracted_at": "2026-12-17T22:50:56.453825+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -382,42 +861,18 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "G-Dragon 所属社 Galaxy Corporation 计划推出人形机器人 K-pop 组合",
+    "title_zh": "G-Dragon所属社拟推出机器人K-pop组合，人形机器人可对话、唱歌、跳舞",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "主体：G-Dragon 所属社 Galaxy Corporation",
-      "计划：推出机器人 K-pop 组合",
-      "机器人能力：可对话、唱歌、跳舞（人形机器人）",
-      "来源：Fortune 报道"
+      "主体：G-Dragon所属社（原文未具名）",
+      "计划：推出机器人K-pop组合",
+      "机器人能力：可对话、唱歌、跳舞",
+      "来源：Fortune报道"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：G-Dragon 所属社 Galaxy Corporation 计划推出机器人 K-pop 组合，成员为可对话、唱歌和跳舞的人形机器人。]",
-    "extracted_at": "2026-12-17T12:29:58.492201+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "KPop Demon Hunters Toys: Where to Buy Hasbro’s Light Sticks and How Much They Cost - Revista Merca2.0",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTnpRUmtSMzJHUkI5b2x1eWtodHFtblY1NzVQU0ViU29ybmg4RURVM1MtTjZxN2R4cXo3WkZwbXQ2NjFKZExHeEtOb1N4MXo1OVpTZVNxV2JyR2NNb2V3SVVSRlR2ZVhqQjFVSmI3dUpPNnNOczktX2o0dlNSYzFOOVhtbE8zRVNJREk1Unc2SC0wWjVLbzN6dm5INXJ3bkJQS3ZOQmpTZU0?oc=5",
-    "content": "KPop Demon Hunters Toys: Where to Buy Hasbro’s Light Sticks and How Much They Cost Revista Merca2.0",
-    "published_at": "1217google-kpop",
-    "published_ts": 1797437666.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "《KPop Demon Hunters》周边：孩之宝应援棒购买渠道与售价",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "原文仅提及孩之宝（Hasbro）推出《KPop Demon Hunters》应援棒（Light Sticks）周边，并称报道将说明购买渠道与价格",
-      "原文未提及具体售价、购买平台、发售日期或任何具名数据"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：孩之宝（Hasbro）推出《KPop Demon Hunters》应援棒周边，报道将介绍购买渠道与售价。]",
-    "extracted_at": "2026-12-17T12:30:00.574185+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：G-Dragon所属社计划推出机器人K-pop组合，人形机器人可对话、唱歌和跳舞]",
+    "extracted_at": "2026-12-17T22:50:57.517596+08:00"
   },
   {
     "source_id": "asianwiki",
