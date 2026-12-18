@@ -1,5 +1,299 @@
 [
   {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "BESTie Takes 1st-Ever Music Show Win 13 Years After Debut On “Music Bank”",
+    "url": "https://www.soompi.com/article/1898416wpp/bestie-takes-1st-ever-music-show-win-13-years-after-debut-on-music-bank",
+    "content": "BESTie has taken home their first-ever music show trophy! KBS 2TV’s “Music Bank” did not air a new episode on December 18, but the music show still announced this week’s winner on its official website. BESTie claimed first place with their 2013 track “Love Options,” earning a total of 4,348 points on the Music Bank&#8230; Continue reading BESTie Takes 1st-Ever Music Show Win 13 Years After Debut On &#8220;Music Bank&#8221;\nThe post BESTie Takes 1st-Ever Music Show Win 13 Years After Debut On &#8220;Music Bank&#8221; appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797587635.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "BESTie出道13年凭《Love Options》首夺《音乐银行》一位",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "BESTie于2013年发行的歌曲《Love Options》在KBS 2TV《音乐银行》获得第一名，总分4,348分。",
+      "《音乐银行》12月18日未播出新一期节目，但通过官方网站公布了本周一位。",
+      "这是BESTie出道13年来首次获得音乐节目一位。"
+    ],
+    "summary_zh": "KBS 2TV《音乐银行》12月18日虽未播出新节目，但通过官网公布本周一位为BESTie的2013年歌曲《Love Options》，总分4,348分。这是BESTie出道13年来首次获得音乐节目一位。",
+    "extracted_at": "2026-12-18T18:17:03.990675+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Lee Soo-man Shows K-pop Passion at Idol Production Site - 조선일보",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTA4TlByZEE0WWpPODBCUXJYVVVCM1hxSktFcjhSOTBZNWRGTWZzRUVoRW5qdTNYdFpuajRRbXBGWlFzLS1ndTdCOEpsZ282UjNjU0F0ekhaT0t4OFVJT2I0dVBZX0xJN1FLazNPZVdISWU1M2F2clBGSzFpUk5kYzFqTHNqX2t2aTdDdk53?oc=5",
+    "content": "Lee Soo-man Shows K-pop Passion at Idol Production Site 조선일보",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797586425.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "李秀满现身偶像制作现场 展现K-pop热情",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及李秀满在偶像制作现场展现K-pop热情，未提供具体时间、地点、活动名称或数据"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：李秀满在偶像制作现场展现K-pop热情]",
+    "extracted_at": "2026-12-18T18:17:05.293967+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "\"Arirang\" Leads BTS to Surge in South Korea’s K-pop Album Sales Over 100 Million in 2026 - hellokpop",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmtSTVJ6ZWxwQUhqTVJuNmV3NDZXVGhQNlRxT1hhSG5DQ1NWTS1aQzZBN0xnUE1KMk9sclBQbGdlU1FGZFVZUXd3czYtbUNsckE2ejRyMG00LWJqVGozM1ZDRDNCbzdaZkg1aC12OF9VVGYwbE43RVpqUjhqNlFULVhHME1xRkZqRURMdl8wTnYzZlpVUjIxbEZCaTRRckFMcHA2Rm5rWndwcm9ucWFuZDZHOU43czNh?oc=5",
+    "content": "\"Arirang\" Leads BTS to Surge in South Korea’s K-pop Album Sales Over 100 Million in 2026 hellokpop",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797586228.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "BTS《Arirang》带动韩国K-pop专辑销量2026年突破1亿张",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及BTS的《Arirang》带动韩国K-pop专辑销量在2026年突破1亿张，未提供具体销量数字、时间节点、榜单或具名来源"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：\"Arirang\" Leads BTS to Surge in South Korea’s K-pop Album Sales Over 100 Million in 2026]",
+    "extracted_at": "2026-12-18T18:17:06.663497+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "V from BTS named as K-pop artist best suited for year-end documentary narration - Korea JoongAng Daily",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWFRSE5ucHUwdDNMQXoxUmZjSjl2VHFwbnRCeEprdzFTLWhVdWJjb3hGSmlPMDI1NHJ3RFFUdnJLSmNKT0ZtN0lraHR1MGlENTd1VjFPWnRZa0VNV1otaDF3VzRmMTcxYXBsZTY3dG5KRm9BM3VfdGJyS0VCVnozRkZLVnRZZU5Hd21yS3ZDWlJoUldBcWdIb0FkRVhpeWY5dmU5X1pva3hZQ29pVzFYNGVmNUNkZlpWVEJMU3ExMUc2TVZtRWcwWFdFczM5Qld1?oc=5",
+    "content": "V from BTS named as K-pop artist best suited for year-end documentary narration Korea JoongAng Daily",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797585465.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "BTS成员V被选为最适合年末纪录片旁白的K-pop艺人",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及BTS成员V被选为最适合年末纪录片旁白的K-pop艺人，未提供评选机构、时间、地点或具体数据"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：BTS成员V被选为最适合年末纪录片旁白的K-pop艺人]",
+    "extracted_at": "2026-12-18T18:17:08.015502+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "JTBC Teases Star-Studded 2027 Drama Lineup",
+    "url": "https://www.soompi.com/article/1898407wpp/jtbc-teases-star-studded-2027-drama-lineup",
+    "content": "JTBC is gearing up for an exciting year of K-drama with a star-studded lineup for 2027! On December 18, JTBC unveiled its upcoming drama lineup, featuring leading actresses Kim Hee Ae, Jun Ji Hyun, and Kim So Yeon. First up, Kim Hee Ae, who sparked a sensation with “The World of the Married,” will be&#8230; Continue reading JTBC Teases Star-Studded 2027 Drama Lineup\nThe post JTBC Teases Star-Studded 2027 Drama Lineup appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797584207.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "JTBC公布2027年韩剧阵容：金喜爱、全智贤、金素妍领衔",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "时间：12月18日",
+      "主体：JTBC",
+      "动作：公布2027年韩剧阵容",
+      "阵容包含：金喜爱、全智贤、金素妍",
+      "金喜爱曾出演《夫妻的世界》"
+    ],
+    "summary_zh": "JTBC于12月18日公布了2027年韩剧阵容，主演包括金喜爱、全智贤和金素妍。其中，金喜爱曾因出演《夫妻的世界》而受到关注。原文后续内容被截断，未提供更多具体剧集信息。",
+    "extracted_at": "2026-12-18T18:17:09.320297+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "“2027 Music Core In Japan” Announces 1st Lineup",
+    "url": "https://www.soompi.com/article/1898400wpp/2027-music-core-in-japan-announces-1st-lineup",
+    "content": "“2027 Music Core in Japan” has revealed its first lineup of performing artists! On December 18, MBC announced that “2027 Music Core in Japan” will take place over two days, on March 13 and 14, 2027, at Belluna Dome in Saitama, Japan. The artists confirmed for the lineup so far include A2O LITE, A2O SOUL,&#8230; Continue reading &#8220;2027 Music Core In Japan&#8221; Announces 1st Lineup\nThe post &#8220;2027 Music Core In Japan&#8221; Announces 1st Lineup appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797580493.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "MBC《2027 Music Core in Japan》公布首批阵容，3月13日至14日在埼玉开演",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "时间：2026年12月18日，MBC公布《2027 Music Core in Japan》首批演出阵容",
+      "时间与地点：活动将于2027年3月13日、14日两天在日本埼玉的Belluna Dome举行",
+      "已确认阵容：A2O LITE、A2O SOUL（原文后续名单被截断，未完整列出）"
+    ],
+    "summary_zh": "MBC于12月18日宣布，《2027 Music Core in Japan》将于2027年3月13日和14日在日本埼玉的Belluna Dome举行，为期两天。目前已确认的首批演出阵容包括A2O LITE和A2O SOUL；原文后续名单被截断，未完整列出。",
+    "extracted_at": "2026-12-18T18:17:10.548832+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Lee Sung Min And Kang Ha Neul’s Family Grows Together Through Decades Of Joy And Hardship In “Ode To My Father 2”",
+    "url": "https://www.soompi.com/article/1898379wpp/lee-sung-min-and-kang-ha-neuls-family-grows-together-through-decades-of-joy-and-hardship-in-ode-to-my-father-2",
+    "content": "The upcoming film “Ode to My Father 2” has unveiled new stills capturing Lee Sung Min&#8217;s family members! A sequel to the 2014 hit film “Ode to My Father,” “Ode to My Father 2” follows Jin Man (Lee Sung Min), a father who has spent his life working at Gukje Market, as he clashes with&#8230; Continue reading Lee Sung Min And Kang Ha Neul’s Family Grows Together Through Decades Of Joy And Hardship In “Ode To My Father 2”\nThe post Lee Sung Min And Kang Ha Neul’s Family Grows Together Through Decades Of Joy And Hardship In “Ode To My Father 2” appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797578000.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "《国际市场2》公开李圣旻与姜河那家族剧照，展现数十年悲欢离合",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "电影《国际市场2》是2014年热门电影《国际市场》的续集。",
+      "影片讲述在国济市场工作一辈子的父亲陈万（李圣旻饰）的故事。",
+      "新公开的剧照捕捉了李圣旻的家族成员，包括姜河那。",
+      "剧照展现家族成员共同经历数十年的喜悦与艰辛。"
+    ],
+    "summary_zh": "电影《国际市场2》公开了新剧照，展示了李圣旻饰演的父亲陈万及其家族成员，包括姜河那。作为2014年热门电影《国际市场》的续集，本片讲述在国济市场工作一辈子的父亲陈万的故事，剧照呈现了家族成员共同度过数十年的喜悦与艰辛。",
+    "extracted_at": "2026-12-18T18:17:13.039615+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "K-pop album sales in S. Korea top 100 mln copies in 2026 - Yonhap News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hVG1DYTdBYXVFdjNsOE1OWXhYb0hlSW5CZW5lWEl3dUo0cWg5ZWZpU2hGYWFLYWtHYTdUY0pMdWdmbi05UXQ0bUpRaTdfN0ZHQXdfUGlBTHQzUQ?oc=5",
+    "content": "K-pop album sales in S. Korea top 100 mln copies in 2026 Yonhap News Agency",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797576800.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "韩国K-pop专辑销量2026年突破1亿张",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅称韩国K-pop专辑销量在2026年突破1亿张，来源为韩联社（Yonhap News Agency）",
+      "原文未提及具体艺人、组合、发行时间、统计口径或数据发布机构"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：韩国K-pop专辑销量在2026年突破1亿张（韩联社报道）]",
+    "extracted_at": "2026-12-18T18:17:14.369061+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Cha Seung Won’s Family Sees Him As A Powerless Dad Despite His Legendary Past In “Retired Personnel Management”",
+    "url": "https://www.soompi.com/article/1898364wpp/cha-seung-wons-family-sees-him-as-a-powerless-dad-despite-his-legendary-past-in-retired-personnel-management",
+    "content": "“Retired Personnel Management” has unveiled new stills introducing the family of former black agent Cha Seung Won! “Retired Personnel Management” follows Kim Chul Soo (Cha Seung Won), a former National Intelligence Service (NIS) black agent who now runs a neighborhood car wash, and Go Yo Han (Kim Do Hoon), a former field agent who gets&#8230; Continue reading Cha Seung Won’s Family Sees Him As A Powerless Dad Despite His Legendary Past In “Retired Personnel Management”\nThe post Cha Seung Won’s Family Sees Him As A Powerless Dad Despite His Legendary Past In “Retired Personnel Management” appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797574264.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "车胜元新剧《退休人员管理》公开家庭剧照，家人视其为无力的父亲",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": false,
+    "facts_list": [
+      "韩剧《退休人员管理》公开了介绍前黑色要员车胜元家人的新剧照",
+      "车胜元在剧中饰演金哲秀，曾是国情院黑色要员，现在经营一家社区洗车店",
+      "金度勋饰演高耀汉，是一名前现场要员",
+      "剧照显示家人将车胜元视为无力的父亲，尽管他过去有传奇经历"
+    ],
+    "summary_zh": "韩剧《退休人员管理》公开了新剧照，展示了车胜元饰演的金哲秀的家庭。金哲秀曾是国情院黑色要员，现在经营一家社区洗车店。剧照中，家人将他视为无力的父亲，尽管他过去有着传奇经历。该剧还由金度勋饰演前现场要员高耀汉。",
+    "extracted_at": "2026-12-18T18:17:15.800105+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "NewJeans’ Agency Announces Legal Action Against Malicious Posts And False Rumors",
+    "url": "https://www.soompi.com/article/1898358wpp/newjeans-agency-announces-legal-action-against-malicious-posts-and-false-rumors",
+    "content": "NewJeans’ agency ADOR has announced that it is taking legal action against individuals responsible for malicious posts and the spread of false information about the members. On December 18, ADOR released the following statement: Hello, this is ADOR. Throughout this quarter, we have continued to monitor posts concerning our artists across numerous domestic and international&#8230; Continue reading NewJeans’ Agency Announces Legal Action Against Malicious Posts And False Rumors\nThe post NewJeans’ Agency Announces Legal Action Against Malicious Posts And False Rumors appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797571053.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "NewJeans所属社ADOR宣布对恶意帖子和虚假谣言采取法律行动",
+    "source_type": "韩娱",
+    "risk_level": "中",
+    "is_blurred": false,
+    "facts_list": [
+      "12月18日，ADOR发布声明称本季度持续监控国内外关于艺人的帖子",
+      "ADOR宣布对恶意帖子和虚假信息传播者采取法律行动"
+    ],
+    "summary_zh": "NewJeans所属社ADOR于12月18日发布声明，表示本季度持续监控国内外关于艺人的帖子，并宣布对恶意帖子和虚假信息传播者采取法律行动。声明未提及具体诉讼对象或法律程序细节。",
+    "extracted_at": "2026-12-18T18:17:17.533089+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Uncomfortable to watch, but true: Four realities of Korea’s past in K-drama ‘Tantara’ - Asia News Network",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGZ1VzkwNDV6ZlJrQjNhMjlYNE9YcUlsdzlIX0xkNmY3MW1oYU1LWXBOaEpqaTZwTDR3Nk9Da0ZuUGRQZzBDQ1czWHlOY2Yzcm9SckxEMllrRDVWaW5OTkVvc2RrSnkyUklNSjczMERWbmEyQW9xVGkzbnNhSHh5WnRidFRYNGlRbEVMa1l2LVpQMTFraGppVEhPQlBGMGh4eVRnUmlFMTA2dw?oc=5",
+    "content": "Uncomfortable to watch, but true: Four realities of Korea’s past in K-drama ‘Tantara’ Asia News Network",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797569345.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "韩剧《Tantara》呈现韩国历史四项真实面貌，观感不适但属实",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "原文仅提及韩剧《Tantara》呈现韩国过去的四项真实面貌，并称其观感不适但属实",
+      "原文未提及具体剧集播出平台、演员、播出时间或四项历史现实的具体内容"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：韩剧《Tantara》呈现韩国过去的四项真实面貌，观感不适但属实]",
+    "extracted_at": "2026-12-18T18:17:18.661574+08:00"
+  },
+  {
+    "source_id": "soompi",
+    "source_name": "Soompi",
+    "l1_tab": "韩娱",
+    "title": "Kwon Hae Hyo’s Dark Side To Be Revealed In “Good Partner 2”",
+    "url": "https://www.soompi.com/article/1898345wpp/kwon-hae-hyos-dark-side-to-be-revealed-in-good-partner-2",
+    "content": "The two faces of Kwon Hae Hyo will be revealed on the next episode of “Good Partner 2”! SBS’s “Good Partner 2” tells the story of Cha Eun Kyung (Jang Nara), a star lawyer for whom divorce is her calling, and Kang Hye Seong (Kim Hye Yoon), an experienced lawyer who is serious about divorce,&#8230; Continue reading Kwon Hae Hyo&#8217;s Dark Side To Be Revealed In &#8220;Good Partner 2&#8221;\nThe post Kwon Hae Hyo&#8217;s Dark Side To Be Revealed In &#8220;Good Partner 2&#8221; appeared first on Soompi.",
+    "published_at": "1218soompi",
+    "published_ts": 1797565857.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "权海骁在《好搭档2》中隐藏的另一面即将揭晓",
+    "source_type": "韩剧",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "SBS剧集《好搭档2》讲述离婚专业明星律师车恩京（张娜拉饰）与认真对待离婚的资深律师姜惠成（金惠允饰）的故事",
+      "权海骁在《好搭档2》中的两面性将在下一集揭晓"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：权海骁在《好搭档2》中的两面性将在下一集揭晓]",
+    "extracted_at": "2026-12-18T18:17:19.998074+08:00"
+  },
+  {
     "source_id": "google-kpop",
     "source_name": "Google News",
     "l1_tab": "韩娱",
@@ -7,22 +301,47 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1luTEFVcUVlMC1rdVFCcENqdG1Pa3NubEdHQ25wVHZvQnBMbmktbEJzX0VJZldITVdDa3o3MElEdWEtaTNhOUZWLVp4U2VuOXdiVC0zTzhPcEhreEt1TG41WC1WOHNSTVhWak5mdFRVZXhNNWw4OVhWc0lGWF9SWmFINnlCODdOaWw2eXlCTVpCY0k1N1p2akVWQ0RXUkxBbTI1YXI5eG4wU2R6U1Q1TFRqWTBWQmpkcXgybjRxQmIwb2dQNnFqZExTcjJzNmpBQUZCNQ?oc=5",
     "content": "QUIZ: Tell Us About Your K-Pop Tastes And We’ll Guess What You Really Want For Christmas This Year Soompi",
     "published_at": "1218google-kpop",
-    "published_ts": 1797564825.0,
+    "published_ts": 1797565000.0,
     "category": "韩娱",
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "Soompi 圣诞测验：根据你的 K-pop 口味猜你今年最想要的圣诞礼物",
+    "title_zh": "Soompi 圣诞测验：根据 K-pop 喜好猜你今年圣诞真正想要的礼物",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "Soompi 发布一篇圣诞主题互动测验，标题为《Tell Us About Your K-Pop Tastes And We'll Guess What You Really Want For Christmas This Year》",
-      "测验形式为：读者填写自己的 K-pop 口味偏好，由测验推测其今年最想要的圣诞礼物",
+      "Soompi 发布一篇圣诞主题互动测验，标题为《Tell Us About Your K-Pop Tastes And We’ll Guess What You Really Want For Christmas This Year》",
+      "测验形式为读者填写 K-pop 喜好，由测验推测其今年圣诞真正想要的礼物",
       "原文未提及具体艺人、组合、歌曲、日期、数据或具名来源"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：Soompi 发布圣诞主题互动测验，让读者填写自己的 K-pop 口味偏好，并据此推测其今年最想要的圣诞礼物。]",
-    "extracted_at": "2026-12-18T11:46:43.956517+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：Soompi 发布圣诞主题互动测验，读者填写自己的 K-pop 喜好后，测验会推测其今年圣诞真正想要的礼物。]",
+    "extracted_at": "2026-12-18T18:17:21.922369+08:00"
+  },
+  {
+    "source_id": "google-kpop",
+    "source_name": "Google News",
+    "l1_tab": "韩娱",
+    "title": "Lights, K-pop, fireworks: DDP gets ready to ring in 2027 - The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBdDFYMkF4STJ3R194ZkVacU1oUG9qQS0wQ0RCbTVjTGZ5NlhoQ1lHUU1YeW9jLS1sQmNVVThtRG12aHRONmxjWFAzNWx6cFZxeDZWRmhsZw?oc=5",
+    "content": "Lights, K-pop, fireworks: DDP gets ready to ring in 2027 The Korea Herald",
+    "published_at": "1218google-kpop",
+    "published_ts": 1797564574.0,
+    "category": "韩娱",
+    "source_lang": "en",
+    "image_url": "",
+    "is_new": true,
+    "title_zh": "首尔DDP跨年活动预告：灯光秀、K-pop演出与烟花迎接2027年",
+    "source_type": "韩娱",
+    "risk_level": "低",
+    "is_blurred": true,
+    "facts_list": [
+      "活动地点：首尔东大门设计广场（DDP）",
+      "活动内容：灯光秀、K-pop演出、烟花",
+      "活动主题：迎接2027年新年"
+    ],
+    "summary_zh": "[原文未提及具体行为，仅称：首尔东大门设计广场（DDP）将以灯光秀、K-pop演出和烟花迎接2027年新年。]",
+    "extracted_at": "2026-12-18T18:17:22.931356+08:00"
   },
   {
     "source_id": "soompi",
@@ -37,16 +356,16 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "测验：告诉我们你的K-Pop品味，猜猜你今年圣诞真正想要什么",
+    "title_zh": "测验：告诉我们你的K-Pop品味，猜猜你今年圣诞节真正想要什么",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文为Soompi发布的互动测验文章，无具体时间、地点、人物或数据",
-      "测验形式：从10个K-pop组合的歌曲中挑选，据此猜测读者圣诞心愿"
+      "原文为Soompi发布的互动测验文章，无具体时间、地点、数据或具名来源",
+      "测验形式：从10个K-pop组合中挑选歌曲，据此猜测读者圣诞节真正想要的东西"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：从10个K-pop组合中挑选歌曲，测验将猜测你今年圣诞真正想要什么]",
-    "extracted_at": "2026-12-18T11:46:45.002642+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：从10个K-pop组合中挑选歌曲，测验将猜测你今年圣诞节真正想要什么]",
+    "extracted_at": "2026-12-18T18:17:24.173466+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -66,11 +385,10 @@
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文仅提及剧名《100 Days of Deception》与中国韩剧盗版担忧相关，未提供具体盗版行为、平台、时间或数据",
-      "来源为 The Korea Herald"
+      "原文仅提及剧名《100 Days of Deception》与中国韩剧盗版担忧相关，未提供具体时间、平台、数据或具名来源"
     ],
     "summary_zh": "[原文未提及具体行为，仅称：《100 Days of Deception》加剧了中国韩剧盗版问题的担忧]",
-    "extracted_at": "2026-12-18T11:46:46.159273+08:00"
+    "extracted_at": "2026-12-18T18:17:25.164976+08:00"
   },
   {
     "source_id": "soompi",
@@ -85,17 +403,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "Jin Young 确认出演新剧《Eulatchacha》首次挑战科幻喜剧英雄题材",
+    "title_zh": "Jin Young 确认主演新剧《Eulatchacha》",
     "source_type": "韩剧",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
-      "12月17日，Jin Young 所属社 Management Run 确认其被选为新剧《Eulatchacha》（罗马音标题）主角",
-      "该剧为超级英雄题材，Jin Young 将首次挑战科幻喜剧英雄剧",
-      "Jin Young 此前曾出演多种题材作品"
+      "12月17日，Jin Young 所属社 Management Run 确认其将出演新剧《Eulatchacha》主角",
+      "该剧为超级英雄题材，Jin Young 首次挑战科幻喜剧英雄剧",
+      "Jin Young 此前曾出演多种类型作品"
     ],
-    "summary_zh": "12月17日，Jin Young 所属社 Management Run 确认，Jin Young 已确定出演新剧《Eulatchacha》（罗马音标题）主角。该剧为超级英雄题材，Jin Young 此前曾出演多种题材作品，此次将首次挑战科幻喜剧英雄剧。",
-    "extracted_at": "2026-12-18T11:46:47.311468+08:00"
+    "summary_zh": "12月17日，Jin Young 所属社 Management Run 确认，Jin Young 已确定出演新剧《Eulatchacha》主角。该剧为超级英雄题材，Jin Young 将首次挑战科幻喜剧英雄剧。此前他曾出演多种类型作品。",
+    "extracted_at": "2026-12-18T18:17:26.475269+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -110,17 +428,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "泰国K-pop偶像出身CEO Mintthy转型制作GL剧",
+    "title_zh": "泰国K-pop偶像出身CEO Mintthy转型制作GL剧集",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "主体：泰国K-pop偶像出身的Mintthy，现身份为CEO",
+      "主体：泰国K-pop偶像出身的CEO Mintthy",
       "动作：转型制作GL（女同性恋题材）剧集",
-      "来源：The Korea Herald 报道"
+      "信息来源：The Korea Herald"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：泰国K-pop偶像出身的CEO Mintthy如今制作GL剧集。]",
-    "extracted_at": "2026-12-18T11:46:48.538326+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：泰国K-pop偶像出身的CEO Mintthy如今制作GL剧集]",
+    "extracted_at": "2026-12-18T18:17:27.808441+08:00"
   },
   {
     "source_id": "soompi",
@@ -141,36 +459,12 @@
     "is_blurred": false,
     "facts_list": [
       "MBC 新剧《On Your Ground》公开特别海报",
-      "该剧为爱情剧，讲述棒球选手姜海焕（孔明 饰）因一场改变人生的意外，原本前景光明的职业生涯突然中断",
-      "姜海焕与律师转行经纪人的徐熙胜（韩孝周 饰）重逢，徐熙胜是他13年前的初恋",
-      "该资讯由 Soompi 发布"
+      "该剧为爱情剧，讲述棒球选手姜海焕（孔明 饰）因一场改变人生的意外导致原本前景光明的职业生涯突然中断",
+      "姜海焕与律师转行经纪人的徐熙胜（韩孝周 饰）相遇，徐熙胜是他13年前的初恋",
+      "海报主题为两人时隔13年重燃初恋"
     ],
-    "summary_zh": "MBC 新剧《On Your Ground》公开特别海报。该剧为爱情剧，讲述棒球选手姜海焕（孔明 饰）因一场改变人生的意外导致职业生涯突然中断，之后与律师转行经纪人的徐熙胜（韩孝周 饰）重逢，而徐熙胜正是他13年前的初恋。",
-    "extracted_at": "2026-12-18T11:46:50.028602+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "\"GREENGREEN\" Named Best K-pop Album of 2026 by Complex, CORTIS Gains Global Acclaim - hellokpop",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDZaRGMyNWJqTGpHdDNnOHdtN2FHMkdfeElmX0xEcUZBRjV5Wkd1dTBsV19EYndNTWJHTXpkeE9MLXVadGN4bk12ZkExNFB1YkJHMWVNcGFTTUNBcHF5MlJQU1QyQWplTWR1b3A3V1NBNkVpOGlNd2NYQXFySGszQTU2ZXlzRTRZa1Zxa3Q3UHNUbWtueTQxRDAySXk1VkxOaEI5QmFmVXNib1BNNTNiRVFB?oc=5",
-    "content": "\"GREENGREEN\" Named Best K-pop Album of 2026 by Complex, CORTIS Gains Global Acclaim hellokpop",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797561019.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "Complex 评选《GREENGREEN》为2026年最佳K-pop专辑，CORTIS获全球赞誉",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "Complex 将《GREENGREEN》评为2026年最佳K-pop专辑",
-      "CORTIS 获得全球赞誉（原文未提及具体奖项、榜单名次或数据）"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：Complex 将《GREENGREEN》评为2026年最佳K-pop专辑，CORTIS 获得全球赞誉]",
-    "extracted_at": "2026-12-18T11:46:50.877902+08:00"
+    "summary_zh": "MBC 新剧《On Your Ground》公开特别海报。该剧为爱情剧，讲述棒球选手姜海焕（孔明 饰）因一场改变人生的意外导致职业生涯突然中断，之后与律师转行经纪人的徐熙胜（韩孝周 饰）相遇，而徐熙胜正是他13年前的初恋。海报呈现两人时隔13年重燃初恋的主题。",
+    "extracted_at": "2026-12-18T18:17:29.336218+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -185,16 +479,16 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "美国音乐杂志Complex评选CORTIS为2026年最佳K-pop艺人",
+    "title_zh": "美国音乐杂志Complex将CORTIS评为2026年最佳K-pop艺人",
     "source_type": "韩娱",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
       "美国音乐杂志Complex将CORTIS评为2026年最佳K-pop艺人",
-      "消息来源为《The Korea Times》报道"
+      "原文来源为The Korea Times，未提及评选标准、其他入选艺人或具体排名细节"
     ],
     "summary_zh": "[原文未提及具体行为，仅称：美国音乐杂志Complex将CORTIS评为2026年最佳K-pop艺人]",
-    "extracted_at": "2026-12-18T11:46:52.159802+08:00"
+    "extracted_at": "2026-12-18T18:17:30.260238+08:00"
   },
   {
     "source_id": "soompi",
@@ -209,16 +503,16 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "郑恩彩与金忠宰确认结束三年恋情，所属社证实分手",
+    "title_zh": "郑恩彩与金忠宰交往三年后分手，所属社确认",
     "source_type": "韩娱",
     "risk_level": "中",
     "is_blurred": false,
     "facts_list": [
-      "12月18日，郑恩彩所属社PROJECT HOSOO确认两人已分手，声明称“确实已经分手，双方决定为彼此的未来应援”。",
-      "郑恩彩与产品设计师金忠宰交往三年后分手。"
+      "12月18日，郑恩彩所属社PROJECT HOSOO确认两人已分手，声明称“两人已同意为彼此的未来应援”",
+      "郑恩彩与产品设计师金忠宰交往三年后分手"
     ],
-    "summary_zh": "12月18日，演员郑恩彩的所属社PROJECT HOSOO证实，郑恩彩与产品设计师金忠宰在交往三年后已分手。所属社表示：“确实已经分手，双方决定为彼此的未来应援。”两人于三年前开始交往，如今各自走向不同道路。",
-    "extracted_at": "2026-12-18T11:46:54.025888+08:00"
+    "summary_zh": "12月18日，演员郑恩彩所属社PROJECT HOSOO确认，郑恩彩与产品设计师金忠宰在交往三年后分手。所属社表示：“两人确实已经分手，并已同意为彼此的未来应援。”",
+    "extracted_at": "2026-12-18T18:17:31.651922+08:00"
   },
   {
     "source_id": "soompi",
@@ -233,18 +527,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "金宇彬、徐恩秀在《GIFT》联赛抽签中遭遇意外转折",
+    "title_zh": "金宇彬、徐恩秀在tvN《GIFT》联赛抽签中遭遇意外转折",
     "source_type": "韩剧",
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "tvN剧集《GIFT》下一集将出现联赛抽签场景，金宇彬和徐恩秀的角色遭遇意外转折",
-      "《GIFT》改编自人气网漫，是一部体育题材剧集",
-      "金宇彬饰演前职业棒球投手教练郑敏勇（音译）",
-      "剧情中郑敏勇因一场意外事故而……（原文截断）"
+      "tvN新剧《GIFT》改编自人气网漫，金宇彬饰演前职业棒球投球教练郑敏勇",
+      "下一集中，金宇彬与徐恩秀在联赛抽签环节遭遇意外事件",
+      "剧情设定中，郑敏勇因一场意外事故而……（原文此处截断）"
     ],
     "summary_zh": "[原文未提及具体行为，仅称：金宇彬和徐恩秀在tvN《GIFT》下一集的联赛抽签中面临意外转折。]",
-    "extracted_at": "2026-12-18T11:46:55.137372+08:00"
+    "extracted_at": "2026-12-18T18:17:33.069218+08:00"
   },
   {
     "source_id": "soompi",
@@ -259,42 +552,17 @@
     "source_lang": "en",
     "image_url": "",
     "is_new": true,
-    "title_zh": "《What A Boss Wants》收官收视升至1.0% 《Nine To Six》三周来首次下滑",
+    "title_zh": "《What A Boss Wants》收官收视上升，《Nine To Six》三周来首次下滑",
     "source_type": "韩剧",
     "risk_level": "低",
     "is_blurred": false,
     "facts_list": [
-      "12月17日，MBN浪漫剧《What a Boss Wants》播出大结局，根据Nielsen Korea数据，全国平均收视率为1.0%，较前集上升。",
-      "tvN剧集《Happy Anding》同日播出，但原文内容在此处截断，未提供具体收视数据。",
-      "标题提及《Nine To Six》收视三周来首次下滑，但正文未包含相关具体数据。"
+      "12月17日，MBN浪漫剧《What A Boss Wants》播出大结局，根据Nielsen Korea数据，全国平均收视率为1.0%。",
+      "tvN剧集《Happy Anding》的收视情况在原文中被截断，未提供具体数据。",
+      "《Nine To Six》的收视率在三周内首次出现下滑，但原文未提供具体收视数字。"
     ],
-    "summary_zh": "12月17日，MBN浪漫剧《What a Boss Wants》迎来大结局，根据Nielsen Korea统计，全国平均收视率为1.0%，较上一集有所上升。同日，tvN剧集《Happy Anding》也播出了新一集，但原文未提供其收视数据。此外，标题提到《Nine To Six》收视出现三周来首次下滑，但正文未包含具体数字。",
-    "extracted_at": "2026-12-18T11:46:56.559285+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "CORTIS Hits It Big This Year... No. 1 on U.S. Best K-Pop Albums List, Domestic Streams Up Sixfold - 스포츠조선",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mMlU2UF9NS0FfUHRUX1BHamdpcE44Ri16M3BtSFhoNmVjLV96cElMMC1vdmptTjhCbGZ1N1g0dG5BOWZNb0lqY1JtSkFpVDQyUEJKaWd2UmUtb2xkcGxkNDdVQ2JsYW5kLXhyenpwT1p6bTlLbDFwcnBvQlFVQQ?oc=5",
-    "content": "CORTIS Hits It Big This Year... No. 1 on U.S. Best K-Pop Albums List, Domestic Streams Up Sixfold 스포츠조선",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797552442.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "CORTIS 登顶美国最佳 K-Pop 专辑榜，韩国国内流媒体播放量增长六倍",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "原文仅称 CORTIS 今年成绩亮眼，未提及具体专辑名、发行日期或榜单名称",
-      "原文称 CORTIS 位列美国最佳 K-Pop 专辑榜第1名，但未说明该榜单的发布机构与统计周期",
-      "原文称 CORTIS 韩国国内流媒体播放量增长六倍，但未给出具体播放量数字或对比时间范围"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：CORTIS 今年成绩亮眼，位列美国最佳 K-Pop 专辑榜第1名，韩国国内流媒体播放量增长六倍。]",
-    "extracted_at": "2026-12-18T11:46:57.925464+08:00"
+    "summary_zh": "12月17日，MBN浪漫剧《What A Boss Wants》迎来大结局，根据Nielsen Korea数据，全国平均收视率为1.0%，较前集有所上升。同时，tvN剧集《Happy Anding》的收视情况在原文中被截断，未提供具体数据。此外，《Nine To Six》的收视率在三周内首次出现下滑，但原文未提供具体收视数字。",
+    "extracted_at": "2026-12-18T18:17:34.772575+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -315,82 +583,10 @@
     "is_blurred": true,
     "facts_list": [
       "Complex 公布 2026 年最佳 K-Pop 专辑榜单，CORTIS 位列第一",
-      "原文未提及具体专辑名、发行日期、榜单名次以外的数据或具名来源"
+      "原文未提及具体专辑名、发行日期、榜单名次细节或其他上榜艺人"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：CORTIS 登顶 Complex 评选的 2026 年最佳 K-Pop 专辑榜]",
-    "extracted_at": "2026-12-18T11:46:59.191944+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "CORTIS — Named 2026’s Best K-Pop Album by Complex - The Korea Daily",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzS3VxeHJZM0lkbUdxdHFhNTJ1eUMzaDRMbzNleWRyWlAyRVpHV2dBN1E1dmRSaHY4d2M5WW12bloyNHVEeUx4OG43dzZ5Zm9acmdkUEdtRzFpVXpGOUtnMTFyWWlGWkU2dXc?oc=5",
-    "content": "CORTIS — Named 2026’s Best K-Pop Album by Complex The Korea Daily",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797550959.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "CORTIS 专辑获 Complex 评为 2026 年最佳 K-Pop 专辑",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "Complex 将 CORTIS 的专辑评为 2026 年最佳 K-Pop 专辑",
-      "原文未提及专辑名称、发行时间、榜单排名或评选标准等具体信息"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：Complex 将 CORTIS 的专辑评为 2026 年最佳 K-Pop 专辑]",
-    "extracted_at": "2026-12-18T11:47:00.065175+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "EJAE, Audrey Nuna and Rei Ami Perform “What It Sounds Like” Live for the First Time - Complex",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGZ2ZlFuMWdEUzUwNkQzYjU2MUFJbTFiRXRmYXJGVWNTT2dPbG9zdTM5OHJ0ei0zZEpVaDZ3WVJfNEduOHNQd280TXBpU2Q2eHdZWktBak0wRWNULWNmdTZLQl9fcTlkOTQ3emdBUnpjZDJYSWNaM0tyU3Fpd2pKcV8xd2c?oc=5",
-    "content": "EJAE, Audrey Nuna and Rei Ami Perform “What It Sounds Like” Live for the First Time Complex",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797547012.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "EJAE、Audrey Nuna、Rei Ami首次现场演唱《What It Sounds Like》",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "EJAE、Audrey Nuna、Rei Ami三人首次现场演唱歌曲《What It Sounds Like》",
-      "报道来源为 Complex"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：EJAE、Audrey Nuna 与 Rei Ami 首次现场演唱《What It Sounds Like》]",
-    "extracted_at": "2026-12-18T11:47:00.861610+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "CLOSE YOUR EYES Talk World Tour, 'Open Your Eyes' And Critical Acclaim - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUt1ZC1pbFVRRkliMk42eDdYZmxPVXNHb0UzR0RYN0E5NzVjeWF6ZmVweHVoN1QzcmFIYmlSTllJTlJreXhXTWpCTkRRT191S2Q2QmxNZUZSeU9GS3RhXzRiVC01RVMyWHdPZTktdzNmYkMxMFpuM20yVWJwczluN2xRaE8tNzhqd2RkWGJ5UE85eGlqU18tdjNvUTc5bWotNHB5Y09ISnJORTRyVi1nb1FqRUVfT0dpN1lSSQ?oc=5",
-    "content": "CLOSE YOUR EYES Talk World Tour, 'Open Your Eyes' And Critical Acclaim Forbes",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797545745.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "CLOSE YOUR EYES 谈世界巡演、专辑《Open Your Eyes》与乐评赞誉",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "原文仅提供标题：CLOSE YOUR EYES 接受 Forbes 采访，谈及世界巡演、作品《Open Your Eyes》及乐评赞誉",
-      "原文未提及巡演城市、场次、日期、专辑销量或具体乐评来源等任何细节"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：CLOSE YOUR EYES 谈世界巡演、'Open Your Eyes' 与乐评赞誉]",
-    "extracted_at": "2026-12-18T11:47:02.187040+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：CORTIS 登顶 Complex 评选的 2026 年最佳 K-Pop 专辑榜。]",
+    "extracted_at": "2026-12-18T18:17:35.851200+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -410,11 +606,10 @@
     "risk_level": "低",
     "is_blurred": true,
     "facts_list": [
-      "原文仅提及 FandomWire 发布《KPop Demon Hunters》4K Criterion Collection 版评测",
-      "原文未提及评测作者、发布日期、评分、具体评价内容或任何数据"
+      "原文仅提及 FandomWire 发布《KPop Demon Hunters》4K Criterion Collection 版评测，未提供评测内容、发行日期、规格参数或评分等具体信息"
     ],
-    "summary_zh": "[原文未提及具体行为，仅称：KPop Demon Hunters 4K: Criterion Collection Review - FandomWire]",
-    "extracted_at": "2026-12-18T11:47:03.101048+08:00"
+    "summary_zh": "[原文未提及具体行为，仅称：FandomWire 发布《KPop Demon Hunters》4K Criterion Collection 版评测]",
+    "extracted_at": "2026-12-18T18:17:36.903609+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -435,11 +630,11 @@
     "is_blurred": false,
     "facts_list": [
       "《KPop Demon Hunters》推出全新沉浸式体验项目",
-      "该项目候补名单人数已超过20,000名粉丝",
-      "信息来源为 Parade Magazine 报道"
+      "该体验项目的候补名单人数已超过20,000名粉丝",
+      "消息来源为 Parade Magazine"
     ],
-    "summary_zh": "据 Parade Magazine 报道，《KPop Demon Hunters》全新沉浸式体验项目已吸引超过20,000名粉丝加入候补名单。原文未提及该体验的具体地点、开放时间及内容细节。",
-    "extracted_at": "2026-12-18T11:47:04.097522+08:00"
+    "summary_zh": "据 Parade Magazine 报道，《KPop Demon Hunters》将推出全新沉浸式体验项目，目前该项目候补名单上的粉丝人数已超过20,000人。原文未提及体验项目的具体地点、开放时间及内容细节。",
+    "extracted_at": "2026-12-18T18:17:38.051167+08:00"
   },
   {
     "source_id": "google-kpop",
@@ -464,31 +659,7 @@
       "来源：KOLO | 8 News Now 报道"
     ],
     "summary_zh": "[原文未提及具体行为，仅称：Luminescent Dance Team 将举办年度 K-Pop 节日展演]",
-    "extracted_at": "2026-12-18T11:47:04.969998+08:00"
-  },
-  {
-    "source_id": "google-kpop",
-    "source_name": "Google News",
-    "l1_tab": "韩娱",
-    "title": "KPop Demon Hunters Toys: How Much Does the Derpy Furby Cost and Where Can You Buy It? - Revista Merca2.0",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFVzUnpVbzE5UERlUFg0UXR1V0EyZEQ2ek1pQnluUjhLbmpMOXMzeVZURmpRYzZ0VlE2RTV2aVo3LXVPeGdjRkQ2V0dTYkhnT3pmV3NILWF0UGdWVzJyeGVJOGlHeGNoWUp2eHdRUFVOWDZGOGhNNVM4czdnbjBSX2I2M00yNnRYM2F4V0pNMTNRdF9ocGhZTjF6NFhMTThiRHc0N2RRWnJvRmN5?oc=5",
-    "content": "KPop Demon Hunters Toys: How Much Does the Derpy Furby Cost and Where Can You Buy It? Revista Merca2.0",
-    "published_at": "1218google-kpop",
-    "published_ts": 1797527068.0,
-    "category": "韩娱",
-    "source_lang": "en",
-    "image_url": "",
-    "is_new": true,
-    "title_zh": "《KPop Demon Hunters》周边玩具：Derpy Furby 售价与购买渠道",
-    "source_type": "韩娱",
-    "risk_level": "低",
-    "is_blurred": true,
-    "facts_list": [
-      "原文仅提及《KPop Demon Hunters》推出 Derpy Furby 玩具，并询问其价格与购买渠道",
-      "原文未提及具体售价、发售日期、销售平台或任何具名来源"
-    ],
-    "summary_zh": "[原文未提及具体行为，仅称：KPop Demon Hunters Toys: How Much Does the Derpy Furby Cost and Where Can You Buy It?]",
-    "extracted_at": "2026-12-18T11:47:06.457570+08:00"
+    "extracted_at": "2026-12-18T18:17:39.222815+08:00"
   },
   {
     "source_id": "asianwiki",
